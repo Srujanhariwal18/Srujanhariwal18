@@ -109,7 +109,7 @@ An aspiring software engineer from Hubballi, India, exploring the intersection o
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=srujanhariwal18&bg_color=080D1B&color=67E8F9&line=22D3EE&point=22D3EE&area=true&area_color=0284C7&hide_border=true&hide_title=true&hide_grid=true&radius=12&days=30" alt="Daily contributions over the last 30 days"/>
+<img width="100%" src="./assets/contributions.svg" alt="Daily contributions over the last 30 days"/>
 
 </div>
 

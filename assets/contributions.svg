@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 318" width="1056" height="318">
+<title>61 contributions over 30 days, ending 2026-12-27</title>
+<defs>
+  <linearGradient id="fill" x2="0" y2="1">
+    <stop stop-color="#22D3EE" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#0284C7" stop-opacity=".04"/>
+  </linearGradient>
+</defs>
+<style>
+text{font:15px 'Segoe UI',sans-serif;fill:#a2bfd7;text-anchor:middle}
+@media (prefers-reduced-motion:no-preference){
+  #spark{animation:trace 7s linear infinite}
+  #halo{animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+}
+@keyframes trace{from{stroke-dashoffset:90}to{stroke-dashoffset:-1080}}
+@keyframes pulse{from{transform:scale(.6);opacity:.7}to{transform:scale(2);opacity:0}}
+</style>
+<rect width="1056" height="318" rx="18" fill="#080D1B"/>
+<text x="44" y="52" style="text-anchor:start;font-weight:bold;font-size:21px;fill:#67E8F9">Daily contributions</text>
+<text x="1010" y="52" style="text-anchor:end;fill:#DCEBFA;font-size:18px">61 contributions · 30 days</text>
+<path d="M64 260H992" stroke="#19304a"/><text x="34" y="265">0</text>
+<path d="M64 220H992" stroke="#19304a"/><text x="34" y="225">4</text>
+<path d="M64 180H992" stroke="#19304a"/><text x="34" y="185">8</text>
+<path d="M64 140H992" stroke="#19304a"/><text x="34" y="145">12</text>
+<path d="M64 100H992" stroke="#19304a"/><text x="34" y="105">16</text>
+<path d="M64,260 L96,230 L128,260 L160,260 L192,260 L224,260 L256,260 L288,260 L320,260 L352,260 L384,260 L416,260 L448,260 L480,260 L512,260 L544,260 L576,260 L608,260 L640,260 L672,260 L704,260 L736,260 L768,260 L800,260 L832,160 L864,180 L896,260 L928,100 L960,140 L992,140 V260 H64 Z" fill="url(#fill)"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M64,260 L96,230 L128,260 L160,260 L192,260 L224,260 L256,260 L288,260 L320,260 L352,260 L384,260 L416,260 L448,260 L480,260 L512,260 L544,260 L576,260 L608,260 L640,260 L672,260 L704,260 L736,260 L768,260 L800,260 L832,160 L864,180 L896,260 L928,100 L960,140 L992,140" stroke="#0891B2" stroke-width="10" opacity=".16"/>
+  <path d="M64,260 L96,230 L128,260 L160,260 L192,260 L224,260 L256,260 L288,260 L320,260 L352,260 L384,260 L416,260 L448,260 L480,260 L512,260 L544,260 L576,260 L608,260 L640,260 L672,260 L704,260 L736,260 L768,260 L800,260 L832,160 L864,180 L896,260 L928,100 L960,140 L992,140" stroke="#22D3EE" stroke-width="3"/>
+  <path id="spark" d="M64,260 L96,230 L128,260 L160,260 L192,260 L224,260 L256,260 L288,260 L320,260 L352,260 L384,260 L416,260 L448,260 L480,260 L512,260 L544,260 L576,260 L608,260 L640,260 L672,260 L704,260 L736,260 L768,260 L800,260 L832,160 L864,180 L896,260 L928,100 L960,140 L992,140" pathLength="1000" stroke="#E0F2FE" stroke-width="4" stroke-dasharray="55 1115"/>
+</g>
+<circle cx="64" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="96" cy="230" r="3" fill="#A5F3FC"/>
+<circle cx="128" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="160" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="192" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="224" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="256" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="288" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="320" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="352" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="384" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="416" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="448" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="480" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="512" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="544" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="576" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="608" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="640" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="672" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="704" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="736" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="768" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="800" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="832" cy="160" r="3" fill="#A5F3FC"/>
+<circle cx="864" cy="180" r="3" fill="#A5F3FC"/>
+<circle cx="896" cy="260" r="3" fill="#A5F3FC"/>
+<circle cx="928" cy="100" r="3" fill="#A5F3FC"/>
+<circle cx="960" cy="140" r="3" fill="#A5F3FC"/>
+<circle cx="992" cy="140" r="3" fill="#A5F3FC"/>
+<circle id="halo" cx="992" cy="140" r="9" fill="#22D3EE" opacity=".3"/>
+<circle cx="992" cy="140" r="5" fill="#E0F2FE"/>
+<text x="64" y="292">Nov 28</text>
+<text x="288" y="292">Dec 5</text>
+<text x="512" y="292">Dec 12</text>
+<text x="736" y="292">Dec 19</text>
+<text x="992" y="292">Dec 27</text>
+</svg>
