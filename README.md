@@ -1,29 +1,30 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:050816,45:0B1F44,80:075985,100:06B6D4" alt="" />
+![Srujan Hariwal · Full-stack developer in Hubballi, India](./assets/profile-header.svg)
 
-# Hi, I'm Srujan Hariwal 👋
+I like building software around the question someone asks *after* they click submit. Did anyone clean up the street I reported? Which skills in my résumé match this job? When is my library book due?
 
-I'm an aspiring software engineer from **Hubballi, India**. I build full-stack apps for everyday problems, from helping a job seeker tailor a résumé to helping a resident find out whether their street has been cleaned.
+## Featured build · SwachhLens
 
-## Featured projects
+**Follow a street-waste report from the first photo to the cleanup.** A resident can drop a pin on a map, add a photo, and get a tracking ticket. Municipal staff can use that same report to assign the work and post cleanup evidence. Residents can follow along in **Kannada or English**.
 
-### 📄 CareerLens
+[Explore SwachhLens](https://github.com/Srujanhariwal18/SwachhLens) · [See how the system fits together](https://github.com/Srujanhariwal18/SwachhLens#system-architecture)
 
-Compare a résumé with a job description, see which skills match, and revise the draft in the same workspace. Choose **Try a sample** to explore it without uploading a résumé or creating an account.
+## Two more projects to explore
 
-**[Open CareerLens ↗](https://ai-resume-analyzer-delta-six.vercel.app)** · [Explore the code](https://github.com/Srujanhariwal18/AI-Resume-Analyzer)
+| Project | A good place to start |
+| --- | --- |
+| **[CareerLens](https://github.com/Srujanhariwal18/AI-Resume-Analyzer)** | [Open the workspace](https://ai-resume-analyzer-delta-six.vercel.app) and choose **Try a sample**. Compare a résumé with a job description, see which terms are missing, and edit the draft in the same session. |
+| **[Smart Library](https://github.com/Srujanhariwal18/smart-library)** | Start with the catalog. A phone camera can scan a book’s ISBN, and a librarian can track the loan through renewal and return. The app runs locally with SQLite or in the cloud with Supabase. |
 
-### 🌱 SwachhLens · CleanCity
+## At my desk
 
-Residents can photograph street waste, pin it on a map, and use a ticket to follow the cleanup. The reporting flow supports **Kannada and English**, and municipal staff can publish evidence when the work is done.
+I use **React and TypeScript** for interfaces and **Node.js, Express, and PostgreSQL** behind them. I’m working through data structures and algorithms in **Java** and learning how operating systems manage the resources my apps use.
 
-`React` `TypeScript` `Express` `PostgreSQL` · [Explore SwachhLens](https://github.com/Srujanhariwal18/SwachhLens)
+## GitHub activity
 
-### 📚 Smart Library
+Each badge shows the latest commit on that project’s default branch. Select one to read the changes behind it.
 
-A college library app where you can scan a book's ISBN with a phone camera, find it in the catalog, and track its loan. It runs locally with SQLite and supports a cloud setup with Supabase.
+[![SwachhLens latest commit](https://img.shields.io/github/last-commit/Srujanhariwal18/SwachhLens?label=SwachhLens&color=176b64)](https://github.com/Srujanhariwal18/SwachhLens/commits)
+[![CareerLens latest commit](https://img.shields.io/github/last-commit/Srujanhariwal18/AI-Resume-Analyzer?label=CareerLens&color=176b64)](https://github.com/Srujanhariwal18/AI-Resume-Analyzer/commits)
+[![Smart Library latest commit](https://img.shields.io/github/last-commit/Srujanhariwal18/smart-library?label=Smart%20Library&color=176b64)](https://github.com/Srujanhariwal18/smart-library/commits)
 
-`React` `Node.js` `SQLite` `Supabase` · [Explore Smart Library](https://github.com/Srujanhariwal18/smart-library)
-
-## What I'm learning
-
-I'm practicing data structures and algorithms in **Java**, learning **Python** and **operating systems**, and exploring how AI can help people work with documents.
+[View my GitHub contribution calendar](https://github.com/Srujanhariwal18#js-contribution-activity)
