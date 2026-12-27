@@ -97,13 +97,17 @@ An aspiring software engineer from Hubballi, India, exploring the intersection o
 
 ## `03` / GITHUB TELEMETRY
 
-Each badge shows the latest commit on that project’s default branch. Select one to read the changes behind it.
+*Every repository tells a story. Every contribution is part of the journey.*
 
-[![SwachhLens latest commit](https://img.shields.io/github/last-commit/Srujanhariwal18/SwachhLens?label=SwachhLens&color=176b64)](https://github.com/Srujanhariwal18/SwachhLens/commits)
-[![CareerLens latest commit](https://img.shields.io/github/last-commit/Srujanhariwal18/AI-Resume-Analyzer?label=CareerLens&color=176b64)](https://github.com/Srujanhariwal18/AI-Resume-Analyzer/commits)
-[![Smart Library latest commit](https://img.shields.io/github/last-commit/Srujanhariwal18/smart-library?label=Smart%20Library&color=176b64)](https://github.com/Srujanhariwal18/smart-library/commits)
+<br/>
 
-[View my GitHub contribution calendar](https://github.com/Srujanhariwal18#js-contribution-activity)
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=Srujanhariwal18&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=080D1B&title_color=67E8F9&icon_color=38BDF8&text_color=DCEBFA" alt="GitHub statistics"/><img width="49%" src="https://streak-stats.demolab.com?user=Srujanhariwal18&theme=tokyonight&hide_border=true&background=080D1B&ring=38BDF8&fire=22D3EE&currStreakLabel=67E8F9" alt="GitHub streak"/>
+
+<br/><br/>
+
+<img width="55%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Srujanhariwal18&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=080D1B&title_color=67E8F9&text_color=DCEBFA" alt="Most used languages"/>
+
+<br/><br/>
 
 </div>
 
