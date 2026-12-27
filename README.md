@@ -109,7 +109,11 @@ An aspiring software engineer from Hubballi, India, exploring the intersection o
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=srujanhariwal18&bg_color=080D1B&color=67E8F9&line=0891B2&point=E0F2FE&area=true&hide_border=true&custom_title=CONTRIBUTION%20FREQUENCY" alt="Contribution graph"/>
+**Contribution calendar · Last 12 months**
+
+<a href="https://github.com/Srujanhariwal18#js-contribution-activity">
+  <img width="100%" src="https://ghchart.rshah.org/0891b2/Srujanhariwal18" alt="Srujan Hariwal’s contribution heatmap for the past year. Darker cyan marks more contributions."/>
+</a>
 
 </div>
 
